@@ -1,0 +1,713 @@
+/* =========================================
+   ШРИФТЫ GOOGLE SANS
+   ========================================= */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('fonts/GoogleSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Google Sans';
+    src: url('fonts/GoogleSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Google Sans';
+    src: url('fonts/GoogleSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Google Sans';
+    src: url('fonts/GoogleSans-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* =========================================
+   СБРОС И БАЗОВЫЕ СТИЛИ
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Google Sans', sans-serif; 
+    background-color: #f6f5f2;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   ФИКСИРОВАННАЯ ШАПКА
+   ========================================= */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(43, 45, 42, 0.85);
+    backdrop-filter: blur(5px);
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fixed-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.fixed-header .logo-circle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fixed-header .nav {
+    display: flex;
+    gap: 30px;
+}
+
+.fixed-header .nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: opacity 0.3s;
+    font-weight: 500;
+}
+
+.fixed-header .nav a:hover {
+    opacity: 0.7;
+}
+
+/* =========================================
+   ПЕРВЫЙ ЭКРАН (HERO)
+   ========================================= */
+.hero-wrapper {
+    position: relative;
+    height: 100vh;
+    color: #ffffff;
+    background-color: #2b2d2a;
+    overflow: hidden;
+}
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    /* Временный градиент вместо фото */
+    background: linear-gradient(90deg, rgba(61, 66, 59, 0.95) 0%, rgba(61, 66, 59, 0.7) 45%, rgba(255, 255, 255, 0) 100%);
+}
+
+.hero {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 0 60px;
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin-top: -50px;
+}
+
+.subtitle {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #c2c4b9;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.subtitle .line {
+    display: block;
+    width: 30px;
+    height: 1px;
+    background-color: #c2c4b9;
+}
+
+.subtitle-accent {
+    color: #f25c3a;
+}
+
+.subtitle-accent .line {
+    background-color: #f25c3a;
+}
+
+.title {
+    font-size: 90px;
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.highlight {
+    color: #f25c3a;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 400;
+    margin-bottom: 40px;
+    color: #eaeaea;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 18px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: #f25c3a;
+    color: #fff;
+    border: 2px solid #f25c3a;
+}
+
+.btn-primary:hover {
+    background-color: #d94c2e;
+    border-color: #d94c2e;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-secondary:hover {
+    border-color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================
+   СЕКЦИЯ С КАРТОЧКАМИ (МЕСТА)
+   ========================================= */
+.places-section {
+    padding: 100px 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.places-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.places-title {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-top: 15px;
+    color: #1a1a1a;
+}
+
+.places-desc {
+    max-width: 400px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #666;
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.filters-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.filters-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.filter-btn:hover {
+    background-color: #ebeae6;
+}
+
+.filter-btn.active {
+    background-color: #2e4933;
+    color: #fff;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.place-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: #dcdcdc; /* Заглушка для картинки */
+    margin-bottom: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    font-weight: bold;
+}
+
+.card-image-placeholder {
+    font-size: 20px;
+}
+
+.card-bookmark {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    background: rgba(150, 160, 150, 0.8);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    backdrop-filter: blur(4px);
+    transition: background 0.3s;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.card-bookmark:hover, .card-bookmark.active {
+    background: #f25c3a;
+}
+
+.card-meta {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.section-divider {
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 1px;
+    background-color: #e0e0e0;
+}
+
+/* =========================================
+   СЕКЦИЯ МАРШРУТОВ
+   ========================================= */
+.routes-section {
+    padding: 80px 60px 100px 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: #f6f5f2;
+}
+
+.routes-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.routes-main-title {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-top: 15px;
+    letter-spacing: -1px;
+    color: #1a1a1a;
+}
+
+.routes-desc {
+    max-width: 400px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #666;
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.guides-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+.guide-card {
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 180px;
+    background-color: #ffffff;
+}
+
+.guide-card:hover {
+    background-color: #ebeae6;
+    border-color: #ccc;
+}
+
+.guide-card.active {
+    border-color: #f25c3a;
+    background-color: rgba(242, 92, 58, 0.05);
+}
+
+.guide-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.guide-avatar-placeholder {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #f25c3a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.guide-name {
+    font-weight: 700;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+
+.guide-role {
+    font-size: 12px;
+    color: #888;
+}
+
+.guide-quote {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1a1a1a;
+    font-style: italic;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.guide-arrow {
+    color: #f25c3a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.route-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.route-info {
+    margin-bottom: 30px;
+}
+
+.route-badge {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.route-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.route-timeline {
+    border-top: 1px solid #e0e0e0;
+    margin-bottom: 40px;
+}
+
+.timeline-step {
+    display: flex;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.step-time {
+    width: 80px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #f25c3a;
+    padding-top: 2px;
+}
+
+.step-marker {
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.step-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #f25c3a;
+    border-radius: 50%;
+}
+
+.step-content {
+    flex-grow: 1;
+}
+
+.step-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+.step-desc {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.route-footer-quote {
+    background-color: #ebeae6;
+    padding: 30px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.route-quote-text {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.route-quote-author {
+    font-size: 14px;
+    color: #666;
+}
+
+/* =========================================
+   ФИНАЛЬНАЯ СТРАНИЦА (OUTRO)
+   ========================================= */
+.outro-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #ffffff;
+    background-color: #2b2d2a;
+    overflow: hidden;
+}
+
+.outro-bg-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #3d423b; /* Заглушка */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: rgba(255,255,255,0.2);
+    z-index: 0;
+}
+
+.outro-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(61, 66, 59, 0.95) 0%, rgba(61, 66, 59, 0.7) 45%, rgba(255, 255, 255, 0) 100%);
+}
+
+.outro-content {
+    position: relative;
+    z-index: 2;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.outro-title {
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-top: 20px;
+    line-height: 1.1;
+}
+
+.site-footer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    background-color: rgba(43, 45, 42, 0.85);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.footer-logo-circle {
+    border: 1px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.footer-desc {
+    font-size: 13px;
+    color: #a0b0a3;
+    line-height: 1.4;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.footer-links a:hover {
+    opacity: 0.7;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #6d7d70;
+}

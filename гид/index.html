@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Йошкар-Ола — Йошка местная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА (Фиксированная, полупрозрачная) -->
+    <header class="header fixed-header">
+        <div class="logo">
+            <div class="logo-circle">ЙО</div>
+            <span>Йошка местная</span>
+        </div>
+        <nav class="nav">
+            <a href="#places-section">Места</a>
+            <a href="#routes-section">Маршрут</a>
+        </nav>
+    </header>
+
+    <!-- ПЕРВЫЙ ЭКРАН (ГЛАВНАЯ) -->
+    <section class="hero-wrapper" id="hero-section">
+        <div class="background-overlay"></div>
+
+        <main class="hero">
+            <div class="hero-content">
+                <div class="subtitle">
+                    <span class="line"></span> ГИД, НАПИСАННЫЙ МЕСТНЫМИ
+                </div>
+                
+                <h1 class="title">
+                    Йошкар-Ола.<br>
+                    Город, который<br>
+                    <span class="highlight">удивляет</span>
+                </h1>
+                
+                <p class="description">
+                    Не только набережная. Покажем город живым — через любимые места,<br>
+                    тихие улицы и марийские вкусы.
+                </p>
+
+                <div class="buttons">
+                    <!-- Кнопки (без иконок) -->
+                    <a href="#places-section" class="btn btn-primary">
+                        Исследовать город 
+                    </a>
+                    <a href="#routes-section" class="btn btn-secondary">
+                        Маршрут на день
+                    </a>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- СЕКЦИЯ С КАРТОЧКАМИ (МЕСТА) -->
+    <section class="places-section" id="places-section">
+        <div class="places-header">
+            <div class="places-title-wrap">
+                <div class="subtitle subtitle-accent">
+                    <span class="line"></span> ВЫБЕРИ СВОЕ НАСТРОЕНИЕ
+                </div>
+                <h2 class="places-title">Куда пойдём?</h2>
+            </div>
+            <div class="places-desc">
+                От парадных площадей до мест, о которых рассказывают только друзьям. Фильтруй, сохраняй и собирай свою Йошкар-Олу.
+            </div>
+        </div>
+
+        <!-- Фильтры (без иконок) -->
+        <div class="filters-row">
+            <div class="filters-list">
+                <button class="filter-btn active" data-filter="all">Все места</button>
+                <button class="filter-btn" data-filter="main">Главное</button>
+                <button class="filter-btn" data-filter="history">История</button>
+                <button class="filter-btn" data-filter="temples">Храмы</button>
+                <button class="filter-btn" data-filter="culture">Культура</button>
+                <button class="filter-btn" data-filter="relax">Отдых</button>
+                <button class="filter-btn" data-filter="entertainment">Развлечения</button>
+                <button class="filter-btn" data-filter="saved">Сохранённое</button>
+            </div>
+        </div>
+
+        <!-- Сетка карточек (без картинок, только заглушки) -->
+        <div class="cards-grid" id="cards-container">
+            
+            <a href="#" class="place-card" data-category="main">
+                <div class="card-image">
+                    <!-- Сюда позже добавим <img> -->
+                    <div class="card-image-placeholder">Фото 1</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">НАБЕРЕЖНАЯ · 1-1,5 ЧАСА</div>
+                    <h3 class="card-title">Набережная Брюгге</h3>
+                    <p class="card-desc">Самый узнаваемый вид города: яркие фасады, башенки и отражения в Малой Кокшаге.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="main">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 2</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ЦЕНТР · 40 МИНУТ</div>
+                    <h3 class="card-title">Патриаршая площадь</h3>
+                    <p class="card-desc">Театр кукол, часы «12 апостолов» и лучший старт для неспешной прогулки.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="history">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 3</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ВОЗНЕСЕНСКАЯ УЛ. · 45 МИНУТ</div>
+                    <h3 class="card-title">Царевококшайский кремль</h3>
+                    <p class="card-desc">Каменная крепость в сердце города с прогулочным двором и выставками.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="temples">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 4</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ПЛОЩАДЬ РЕСПУБЛИКИ · 30 МИНУТ</div>
+                    <h3 class="card-title">Благовещенский собор</h3>
+                    <p class="card-desc">Главный новый храм города с нарядным фасадом и тихим внутренним пространством.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="culture">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 5</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ЛЕНИНСКИЙ ПРОСПЕКТ · 1 ЧАС</div>
+                    <h3 class="card-title">Национальная галерея</h3>
+                    <p class="card-desc">Искусство Марий Эл и знаменитые часы с движущимся осликом на фасаде.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="relax">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 6</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ЦЕНТР · 1 ЧАС</div>
+                    <h3 class="card-title">Бульвар Чавайна</h3>
+                    <p class="card-desc">Зелёная пешеходная ось города: фонтаны, лавочки, кафе и привычный ритм местных.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="culture">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 7</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ПАТРИАРШАЯ ПЛОЩАДЬ · 1-1,5 ЧАСА</div>
+                    <h3 class="card-title">Республиканский театр кукол</h3>
+                    <p class="card-desc">Сказочный замок на берегу реки, куда стоит заглянуть не только с детьми.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="main">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 8</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ЦЕНТР · 30 МИНУТ</div>
+                    <h3 class="card-title">Площадь Оболенского-Ноготкова</h3>
+                    <p class="card-desc">Парадная площадь с Национальной галереей, памятником основателю города и необычными часами.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="history">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 9</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ВОЗНЕСЕНСКАЯ УЛ. · 1 ЧАС</div>
+                    <h3 class="card-title">Музей истории Йошкар-Олы</h3>
+                    <p class="card-desc">Небольшой музей в старинном купеческом доме, который знакомит с прошлым Царевококшайска.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="relax">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 10</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">ЦЕНТР · 1-2 ЧАСА</div>
+                    <h3 class="card-title">Парк культуры и отдыха</h3>
+                    <p class="card-desc">Тенистые аллеи, аттракционы и колесо обозрения для отдыха после прогулки по центру.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="relax">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 11</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">УЛИЦА МИРА · 2 ЧАСА</div>
+                    <h3 class="card-title">Ботанический сад-институт</h3>
+                    <p class="card-desc">Тихая зелёная территория с коллекциями растений — хорошая причина выбраться за пределы центра.</p>
+                </div>
+            </a>
+
+            <a href="#" class="place-card" data-category="entertainment">
+                <div class="card-image">
+                    <div class="card-image-placeholder">Фото 12</div>
+                    <div class="card-bookmark">♡</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">КОМСОМОЛЬСКАЯ УЛ. · 2-3 ЧАСА</div>
+                    <h3 class="card-title">Марийский театр оперы и балета</h3>
+                    <p class="card-desc">Современная театральная площадка с оперой, балетом и спектаклями для вечерней программы.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Разделительная полоска -->
+    <div class="section-divider"></div>
+
+    <!-- СЕКЦИЯ С МАРШРУТАМИ -->
+    <section class="routes-section" id="routes-section">
+        <div class="routes-top">
+            <div class="routes-title-wrap">
+                <div class="subtitle subtitle-accent">
+                    <span class="line"></span> ВЫБЕРИТЕ СВОЕГО ГИДА
+                </div>
+                <h1 class="routes-main-title">Маршруты<br>местных</h1>
+            </div>
+            <div class="routes-desc">
+                Три разных взгляда на Йошкар-Олу. Выберите человека — и ниже появится его личный маршрут на один день.
+            </div>
+        </div>
+
+        <!-- Карточки гидов (без фото, просто заглушки) -->
+        <div class="guides-grid">
+            <div class="guide-card active" data-guide="dasha">
+                <div class="guide-header">
+                    <div class="guide-avatar-placeholder">Д</div>
+                    <div>
+                        <div class="guide-name">Даша</div>
+                        <div class="guide-role">гид-краевед</div>
+                    </div>
+                </div>
+                <div class="guide-quote">«Не пытайтесь увидеть всё. Оставьте время просто посидеть у воды»</div>
+                <div class="guide-arrow">→</div>
+            </div>
+
+            <div class="guide-card" data-guide="misha">
+                <div class="guide-header">
+                    <div class="guide-avatar-placeholder">М</div>
+                    <div>
+                        <div class="guide-name">Миша</div>
+                        <div class="guide-role">фотограф-любитель</div>
+                    </div>
+                </div>
+                <div class="guide-quote">«За лучшим видом на набережную перейдите на другой берег перед закатом»</div>
+                <div class="guide-arrow">→</div>
+            </div>
+
+            <div class="guide-card" data-guide="alina">
+                <div class="guide-header">
+                    <div class="guide-avatar-placeholder">А</div>
+                    <div>
+                        <div class="guide-name">Алина</div>
+                        <div class="guide-role">знаток местной кухни</div>
+                    </div>
+                </div>
+                <div class="guide-quote">«После прогулки попробуйте подкоголи — так знакомство с Йошкой станет полным»</div>
+                <div class="guide-arrow">→</div>
+            </div>
+        </div>
+
+        <div class="route-details">
+            <div class="route-info">
+                <div class="route-badge" id="route-badge">МАРШРУТ ДАШИ</div>
+                <h2 class="route-title" id="route-title">Классическая Йошка</h2>
+            </div>
+            <div class="route-timeline" id="route-timeline"></div>
+            <div class="route-footer-quote">
+                <div class="route-quote-text" id="route-quote"></div>
+                <div class="route-quote-author" id="route-author"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ ФИНАЛЬНОЙ СТРАНИЦЫ -->
+    <section class="outro-section" id="outro-section">
+        
+        <!-- Заглушка вместо фото -->
+        <div class="outro-bg-placeholder">ФОТО</div>
+        <div class="outro-overlay"></div>
+        
+        <div class="outro-content">
+            <div class="subtitle" style="color: #c2c4b9; justify-content: center;">
+                <span class="line" style="background-color: #c2c4b9;"></span> ДО ВСТРЕЧИ В ЙОШКЕ
+            </div>
+            <h1 class="outro-title">
+                Город <span class="highlight">впечатлений</span>
+            </h1>
+        </div>
+
+        <!-- Подвал сайта -->
+        <footer class="site-footer">
+            <div class="footer-logo">
+                <div class="logo-circle footer-logo-circle">ЙО</div>
+                <span>Йошка местная</span>
+            </div>
+            <div class="footer-desc">
+                Независимый гид по Йошкар-Оле,<br>
+                собранный с любовью к городу.
+            </div>
+            <div class="footer-links">
+                <a href="#places-section">Места</a>
+                <a href="#routes-section">Маршруты</a>
+                <a href="#hero-section" style="opacity: 0.5;">На главную</a>
+            </div>
+            <div class="footer-copy">
+                © 2026 Йошка местная
+            </div>
+        </footer>
+    </section>
+
+    <!-- СКРИПТЫ -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Логика фильтров и избранного
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const placeCards = document.querySelectorAll('.place-card');
+            let savedCards = JSON.parse(localStorage.getItem('savedPlaces')) || [];
+
+            placeCards.forEach(card => {
+                const title = card.querySelector('.card-title').innerText;
+                const bookmark = card.querySelector('.card-bookmark');
+                if (savedCards.includes(title)) bookmark.classList.add('active');
+            });
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+
+                    const filterValue = button.getAttribute('data-filter');
+
+                    placeCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        const title = card.querySelector('.card-title').innerText;
+
+                        if (filterValue === 'saved') {
+                            if (savedCards.includes(title)) card.style.display = 'flex';
+                            else card.style.display = 'none';
+                        } else if (filterValue === 'all' || filterValue === category) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            placeCards.forEach(card => {
+                const bookmark = card.querySelector('.card-bookmark');
+                const title = card.querySelector('.card-title').innerText;
+
+                bookmark.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+                    if (savedCards.includes(title)) {
+                        savedCards = savedCards.filter(item => item !== title);
+                        bookmark.classList.remove('active');
+                    } else {
+                        savedCards.push(title);
+                        bookmark.classList.add('active');
+                    }
+                    localStorage.setItem('savedPlaces', JSON.stringify(savedCards));
+
+                    const activeFilter = document.querySelector('.filter-btn.active').getAttribute('data-filter');
+                    if (activeFilter === 'saved' && !savedCards.includes(title)) {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+
+            // 2. Логика маршрутов
+            const routesData = {
+                dasha: {
+                    title: "Классическая Йошка",
+                    badge: "МАРШРУТ ДАШИ",
+                    quote: "«Не пытайтесь увидеть всё. Оставьте время просто посидеть у воды»",
+                    author: "— Даша, живет здесь 26 лет",
+                    steps: [
+                        { time: "09:00", title: "Завтрак и кофе", desc: "Начните на бульваре Чавайна: кофе, сырники и утренний город." },
+                        { time: "10:30", title: "Площади и набережная", desc: "Прогулка от площади Оболенского-Ноготкова к Патриаршей." },
+                        { time: "13:00", title: "Марийский обед", desc: "Попробуйте подкоголи, команмелна и местные травяные чаи." },
+                        { time: "15:00", title: "Кремль и старый центр", desc: "Загляните в музей истории и прогуляйтесь по Вознесенской улице." },
+                        { time: "18:30", title: "Закат у воды", desc: "Вернитесь на набережную и проводите день у Малой Кокшаги." }
+                    ]
+                },
+                misha: {
+                    title: "Город в объективе",
+                    badge: "МАРШРУТ МИШИ",
+                    quote: "«За лучшим видом на набережную перейдите на другой берег перед закатом»",
+                    author: "— Миша, городской фотограф",
+                    steps: [
+                        { time: "08:30", title: "Утренний свет", desc: "Сделайте пару кадров на бульваре Чавайна до появления первых прогулочных групп." },
+                        { time: "10:00", title: "Архитектурные детали", desc: "Найдите необычные фасады и часы на площади Оболенского-Ноготкова." },
+                        { time: "13:30", title: "Кофе с видом", desc: "Сделайте паузу на бульваре Чавайна и разберите первые кадры." },
+                        { time: "15:30", title: "Храмы города", desc: "Прогуляйтесь к Благовещенскому собору и Богоявленской церкви." },
+                        { time: "18:00", title: "Золотой час", desc: "Перейдите на противоположный берег реки Малая Кокшага и снимайте закат." }
+                    ]
+                },
+                alina: {
+                    title: "Вкусная прогулка",
+                    badge: "МАРШРУТ АЛИНЫ",
+                    quote: "«После прогулки попробуйте подкоголи — так знакомство с Йошкой станет полным»",
+                    author: "— Алина, знает все вкусные места",
+                    steps: [
+                        { time: "09:30", title: "Завтрак по-марийски", desc: "Начните день с каши, сырников и местными травяным чаем." },
+                        { time: "11:00", title: "Прогулка по центру", desc: "Изучите витрины на бульваре Чавайна и у городских фонтанов." },
+                        { time: "13:00", title: "Подкоголи на обед", desc: "Закажите несколько видов и сравните традиционный вкус." },
+                        { time: "16:30", title: "Рынок и сувениры", desc: "Поищите марийский мёд, травяные сборы и сладости местных мастеров." },
+                        { time: "18:00", title: "Ужин у набережной", desc: "Завершите маршрут подкоголями и вечерней прогулкой у воды." }
+                    ]
+                }
+            };
+
+            const guideCards = document.querySelectorAll('.guide-card');
+            const timeline = document.getElementById('route-timeline');
+            const routeTitle = document.getElementById('route-title');
+            const routeBadge = document.getElementById('route-badge');
+            const routeQuote = document.getElementById('route-quote');
+            const routeAuthor = document.getElementById('route-author');
+
+            function renderRoute(guideId) {
+                const data = routesData[guideId];
+                routeTitle.textContent = data.title;
+                routeBadge.textContent = data.badge;
+                routeQuote.textContent = data.quote;
+                routeAuthor.textContent = data.author;
+
+                timeline.innerHTML = '';
+                data.steps.forEach(step => {
+                    timeline.innerHTML += `
+                        <div class="timeline-step">
+                            <div class="step-time">${step.time}</div>
+                            <div class="step-marker"><div class="step-dot"></div></div>
+                            <div class="step-content">
+                                <div class="step-title">${step.title}</div>
+                                <div class="step-desc">${step.desc}</div>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            guideCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    guideCards.forEach(c => c.classList.remove('active'));
+                    card.classList.add('active');
+                    renderRoute(card.getAttribute('data-guide'));
+                });
+            });
+
+            renderRoute('dasha');
+        });
+    </script>
+</body>
+</html>
