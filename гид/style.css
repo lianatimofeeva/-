@@ -307,6 +307,7 @@ body {
 .filter-btn .icon {
     width: 16px;
     height: 16px;
+    flex-shrink: 0;
 }
 
 .cards-grid {
@@ -367,6 +368,10 @@ body {
 
 .card-bookmark.active svg {
     fill: #ffffff;
+}
+
+.card-bookmark svg {
+    display: block;
 }
 
 .card-meta {
@@ -714,4 +719,9 @@ body {
 .footer-copy {
     font-size: 12px;
     color: #6d7d70;
+}
+
+/* ===== Иконки интерфейса ===== */
+.btn svg {
+    flex-shrink: 0;
 }
