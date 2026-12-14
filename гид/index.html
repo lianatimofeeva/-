@@ -42,11 +42,21 @@
                 </p>
 
                 <div class="buttons">
-                    <!-- Кнопки (без иконок) -->
                     <a href="#places-section" class="btn btn-primary">
                         Исследовать город 
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
                     </a>
                     <a href="#routes-section" class="btn btn-secondary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="5" r="2"></circle>
+                            <path d="M10 9l-3 8"></path>
+                            <path d="M14 9l3 8"></path>
+                            <path d="M9 13h6"></path>
+                            <path d="M12 13v5"></path>
+                        </svg>
                         Маршрут на день
                     </a>
                 </div>
@@ -68,28 +78,56 @@
             </div>
         </div>
 
-        <!-- Фильтры (без иконок) -->
+        <!-- Фильтры -->
         <div class="filters-row">
             <div class="filters-list">
-                <button class="filter-btn active" data-filter="all">Все места</button>
-                <button class="filter-btn" data-filter="main">Главное</button>
-                <button class="filter-btn" data-filter="history">История</button>
-                <button class="filter-btn" data-filter="temples">Храмы</button>
-                <button class="filter-btn" data-filter="culture">Культура</button>
-                <button class="filter-btn" data-filter="relax">Отдых</button>
-                <button class="filter-btn" data-filter="entertainment">Развлечения</button>
-                <button class="filter-btn" data-filter="saved">Сохранённое</button>
+                <button class="filter-btn active" data-filter="all">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                    Все места
+                </button>
+                <button class="filter-btn" data-filter="main">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    Главное
+                </button>
+                <button class="filter-btn" data-filter="history">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    История
+                </button>
+                <button class="filter-btn" data-filter="temples">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"></path><path d="M10 4h4"></path><path d="M5 22V10l7-6 7 6v12H5z"></path><path d="M9 22v-6h6v6"></path></svg>
+                    Храмы
+                </button>
+                <button class="filter-btn" data-filter="culture">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><circle cx="15.5" cy="15.5" r="1.5"></circle><path d="M8.5 15.5l7-7"></path></svg>
+                    Культура
+                </button>
+                <button class="filter-btn" data-filter="relax">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-8"></path><path d="M12 14l-4-4"></path><path d="M12 14l4-4"></path><path d="M12 2l6 8H6l6-8z"></path></svg>
+                    Отдых
+                </button>
+                <button class="filter-btn" data-filter="entertainment">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="8"></line><line x1="12" y1="16" x2="12" y2="22"></line><line x1="2" y1="12" x2="8" y2="12"></line><line x1="16" y1="12" x2="22" y2="12"></line></svg>
+                    Развлечения
+                </button>
+                <button class="filter-btn" data-filter="saved">
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    Сохранённое
+                </button>
             </div>
         </div>
 
-        <!-- Сетка карточек (без картинок, только заглушки) -->
+        <!-- Сетка карточек -->
         <div class="cards-grid" id="cards-container">
-            
+
+            <!-- 1 -->
             <a href="#" class="place-card" data-category="main">
                 <div class="card-image">
-                    <!-- Сюда позже добавим <img> -->
-                    <div class="card-image-placeholder">Фото 1</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/naberezhnaya-brugge.jpg" alt="Набережная Брюгге">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">НАБЕРЕЖНАЯ · 1-1,5 ЧАСА</div>
@@ -98,10 +136,13 @@
                 </div>
             </a>
 
+            <!-- 2 -->
             <a href="#" class="place-card" data-category="main">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 2</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/patriarshaya-ploshchad.jpg" alt="Патриаршая площадь">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ЦЕНТР · 40 МИНУТ</div>
@@ -110,10 +151,13 @@
                 </div>
             </a>
 
+            <!-- 3 -->
             <a href="#" class="place-card" data-category="history">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 3</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/tsarevokokshayskiy-kreml.jpg" alt="Царевококшайский кремль">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ВОЗНЕСЕНСКАЯ УЛ. · 45 МИНУТ</div>
@@ -122,10 +166,13 @@
                 </div>
             </a>
 
+            <!-- 4 -->
             <a href="#" class="place-card" data-category="temples">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 4</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/blagoveshchenskiy-sobor.jpg" alt="Благовещенский собор">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ПЛОЩАДЬ РЕСПУБЛИКИ · 30 МИНУТ</div>
@@ -134,10 +181,13 @@
                 </div>
             </a>
 
+            <!-- 5 -->
             <a href="#" class="place-card" data-category="culture">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 5</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/natsionalnaya-galereya.jpg" alt="Национальная галерея">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ЛЕНИНСКИЙ ПРОСПЕКТ · 1 ЧАС</div>
@@ -146,10 +196,13 @@
                 </div>
             </a>
 
+            <!-- 6 -->
             <a href="#" class="place-card" data-category="relax">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 6</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/bulvar-chavayna.jpg" alt="Бульвар Чавайна">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ЦЕНТР · 1 ЧАС</div>
@@ -158,10 +211,13 @@
                 </div>
             </a>
 
+            <!-- 7 -->
             <a href="#" class="place-card" data-category="culture">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 7</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/teatr-kukol.jpg" alt="Республиканский театр кукол">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ПАТРИАРШАЯ ПЛОЩАДЬ · 1-1,5 ЧАСА</div>
@@ -170,10 +226,13 @@
                 </div>
             </a>
 
+            <!-- 8 -->
             <a href="#" class="place-card" data-category="main">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 8</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/ploshchad-obolenskogo.jpg" alt="Площадь Оболенского-Ноготкова">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ЦЕНТР · 30 МИНУТ</div>
@@ -182,10 +241,13 @@
                 </div>
             </a>
 
+            <!-- 9 -->
             <a href="#" class="place-card" data-category="history">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 9</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/muzey-istorii.jpg" alt="Музей истории Йошкар-Олы">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ВОЗНЕСЕНСКАЯ УЛ. · 1 ЧАС</div>
@@ -194,10 +256,13 @@
                 </div>
             </a>
 
+            <!-- 10 -->
             <a href="#" class="place-card" data-category="relax">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 10</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/park-kultury.jpg" alt="Парк культуры и отдыха">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">ЦЕНТР · 1-2 ЧАСА</div>
@@ -206,10 +271,13 @@
                 </div>
             </a>
 
+            <!-- 11 -->
             <a href="#" class="place-card" data-category="relax">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 11</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/botanicheskiy-sad.jpg" alt="Ботанический сад-институт">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">УЛИЦА МИРА · 2 ЧАСА</div>
@@ -218,10 +286,13 @@
                 </div>
             </a>
 
+            <!-- 12 -->
             <a href="#" class="place-card" data-category="entertainment">
                 <div class="card-image">
-                    <div class="card-image-placeholder">Фото 12</div>
-                    <div class="card-bookmark">♡</div>
+                    <img src="image/teatr-opery.jpg" alt="Марийский театр оперы и балета">
+                    <div class="card-bookmark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
                 </div>
                 <div class="card-content">
                     <div class="card-meta">КОМСОМОЛЬСКАЯ УЛ. · 2-3 ЧАСА</div>
@@ -249,11 +320,11 @@
             </div>
         </div>
 
-        <!-- Карточки гидов (без фото, просто заглушки) -->
+        <!-- Карточки гидов -->
         <div class="guides-grid">
             <div class="guide-card active" data-guide="dasha">
                 <div class="guide-header">
-                    <div class="guide-avatar-placeholder">Д</div>
+                    <img src="image/dasha.jpg" alt="Даша" class="guide-avatar">
                     <div>
                         <div class="guide-name">Даша</div>
                         <div class="guide-role">гид-краевед</div>
@@ -265,7 +336,7 @@
 
             <div class="guide-card" data-guide="misha">
                 <div class="guide-header">
-                    <div class="guide-avatar-placeholder">М</div>
+                    <img src="image/миша.jpg" alt="Миша" class="guide-avatar">
                     <div>
                         <div class="guide-name">Миша</div>
                         <div class="guide-role">фотограф-любитель</div>
@@ -277,7 +348,7 @@
 
             <div class="guide-card" data-guide="alina">
                 <div class="guide-header">
-                    <div class="guide-avatar-placeholder">А</div>
+                    <img src="image/alina.jpg" alt="Алина" class="guide-avatar">
                     <div>
                         <div class="guide-name">Алина</div>
                         <div class="guide-role">знаток местной кухни</div>
@@ -288,6 +359,7 @@
             </div>
         </div>
 
+        <!-- Список дел -->
         <div class="route-details">
             <div class="route-info">
                 <div class="route-badge" id="route-badge">МАРШРУТ ДАШИ</div>
@@ -303,11 +375,14 @@
 
     <!-- СЕКЦИЯ ФИНАЛЬНОЙ СТРАНИЦЫ -->
     <section class="outro-section" id="outro-section">
-        
-        <!-- Заглушка вместо фото -->
-        <div class="outro-bg-placeholder">ФОТО</div>
+
+        <!-- Фотография на фоне -->
+        <img src="image/konets.jpg" alt="Фон" class="outro-bg-img">
+
+        <!-- Затемнение (как на 1 экране) -->
         <div class="outro-overlay"></div>
-        
+
+        <!-- Текст по центру -->
         <div class="outro-content">
             <div class="subtitle" style="color: #c2c4b9; justify-content: center;">
                 <span class="line" style="background-color: #c2c4b9;"></span> ДО ВСТРЕЧИ В ЙОШКЕ
@@ -341,7 +416,8 @@
     <!-- СКРИПТЫ -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // 1. Логика фильтров и избранного
+
+            // --- 1. ЛОГИКА ФИЛЬТРОВ И ИЗБРАННОГО ---
             const filterButtons = document.querySelectorAll('.filter-btn');
             const placeCards = document.querySelectorAll('.place-card');
             let savedCards = JSON.parse(localStorage.getItem('savedPlaces')) || [];
@@ -380,7 +456,7 @@
                 const title = card.querySelector('.card-title').innerText;
 
                 bookmark.addEventListener('click', (e) => {
-                    e.preventDefault(); 
+                    e.preventDefault();
                     if (savedCards.includes(title)) {
                         savedCards = savedCards.filter(item => item !== title);
                         bookmark.classList.remove('active');
@@ -397,7 +473,7 @@
                 });
             });
 
-            // 2. Логика маршрутов
+            // --- 2. ЛОГИКА МАРШРУТОВ (Гиды) ---
             const routesData = {
                 dasha: {
                     title: "Классическая Йошка",
