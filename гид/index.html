@@ -29,13 +29,13 @@
                 <div class="subtitle">
                     <span class="line"></span> ГИД, НАПИСАННЫЙ МЕСТНЫМИ
                 </div>
-
+                
                 <h1 class="title">
                     Йошкар-Ола.<br>
                     Город, который<br>
                     <span class="highlight">удивляет</span>
                 </h1>
-
+                
                 <p class="description">
                     Не только набережная. Покажем город живым — через любимые места,<br>
                     тихие улицы и марийские вкусы.
@@ -43,7 +43,7 @@
 
                 <div class="buttons">
                     <a href="#places-section" class="btn btn-primary">
-                        Исследовать город
+                        Исследовать город 
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <line x1="5" y1="12" x2="19" y2="12"></line>
                             <polyline points="12 5 19 12 12 19"></polyline>
@@ -120,7 +120,6 @@
 
         <!-- Сетка карточек -->
         <div class="cards-grid" id="cards-container">
-
             <!-- 1 -->
             <a href="#" class="place-card" data-category="main">
                 <div class="card-image">
@@ -375,13 +374,13 @@
 
     <!-- СЕКЦИЯ ФИНАЛЬНОЙ СТРАНИЦЫ -->
     <section class="outro-section" id="outro-section">
-
+        
         <!-- Фотография на фоне -->
         <img src="image/konets.jpg" alt="Фон" class="outro-bg-img">
-
+        
         <!-- Затемнение (как на 1 экране) -->
         <div class="outro-overlay"></div>
-
+        
         <!-- Текст по центру -->
         <div class="outro-content">
             <div class="subtitle" style="color: #c2c4b9; justify-content: center;">
@@ -392,10 +391,10 @@
             </h1>
         </div>
 
-        <!-- Подвал сайта -->
+        <!-- Подвал сайта (лежит прямо на фото) -->
         <footer class="site-footer">
             <div class="footer-logo">
-                <div class="logo-circle footer-logo-circle">ЙО</div>
+            <div class="logo-circle footer-logo-circle">ЙО</div>
                 <span>Йошка местная</span>
             </div>
             <div class="footer-desc">
@@ -416,7 +415,7 @@
     <!-- СКРИПТЫ -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-
+            
             // --- 1. ЛОГИКА ФИЛЬТРОВ И ИЗБРАННОГО ---
             const filterButtons = document.querySelectorAll('.filter-btn');
             const placeCards = document.querySelectorAll('.place-card');
@@ -456,7 +455,7 @@
                 const title = card.querySelector('.card-title').innerText;
 
                 bookmark.addEventListener('click', (e) => {
-                    e.preventDefault();
+                    e.preventDefault(); 
                     if (savedCards.includes(title)) {
                         savedCards = savedCards.filter(item => item !== title);
                         bookmark.classList.remove('active');

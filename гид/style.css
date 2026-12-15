@@ -44,30 +44,14 @@ html {
 }
 
 body {
-    font-family: 'Google Sans', sans-serif;
+    font-family: 'Google Sans', sans-serif; 
     background-color: #f6f5f2;
     color: #1a1a1a;
     overflow-x: hidden;
-    line-height: 1.4;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-a {
-    -webkit-tap-highlight-color: transparent;
-}
-
-button {
-    -webkit-tap-highlight-color: transparent;
 }
 
 /* =========================================
-   ФИКСИРОВАННАЯ ШАПКА
+   ФИКСИРОВАННАЯ ШАПКА (Прозрачная, как на 1 экране)
    ========================================= */
 .fixed-header {
     position: fixed;
@@ -75,15 +59,14 @@ button {
     left: 0;
     width: 100%;
     z-index: 100;
-    background-color: rgba(43, 45, 42, 0.85);
+    background-color: rgba(43, 45, 42, 0.85); /* Темный полупрозрачный цвет 1 экрана */
     backdrop-filter: blur(5px);
-    padding: 18px 60px;
+    padding: 20px 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: #ffffff;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    transition: background-color 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Едва заметная полоска снизу */
 }
 
 .fixed-header .logo {
@@ -92,7 +75,6 @@ button {
     gap: 15px;
     font-size: 18px;
     font-weight: 700;
-    letter-spacing: -0.3px;
 }
 
 .fixed-header .logo-circle {
@@ -105,7 +87,6 @@ button {
     align-items: center;
     font-size: 12px;
     font-weight: 600;
-    flex-shrink: 0;
 }
 
 .fixed-header .nav {
@@ -116,28 +97,12 @@ button {
 .fixed-header .nav a {
     color: #fff;
     text-decoration: none;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.3s;
     font-weight: 500;
-    position: relative;
-}
-
-.fixed-header .nav a::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 0;
-    height: 1px;
-    background-color: #f25c3a;
-    transition: width 0.3s ease;
 }
 
 .fixed-header .nav a:hover {
-    opacity: 1;
-}
-
-.fixed-header .nav a:hover::after {
-    width: 100%;
+    opacity: 0.7;
 }
 
 /* =========================================
@@ -158,7 +123,7 @@ button {
     width: 100%;
     height: 100%;
     z-index: 1;
-    background: linear-gradient(90deg, rgba(61, 66, 59, 0.95) 0%, rgba(61, 66, 59, 0.7) 45%, rgba(255, 255, 255, 0) 100%),
+    background: linear-gradient(90deg, rgba(61, 66, 59, 0.95) 0%, rgba(61, 66, 59, 0.7) 45%, rgba(255, 255, 255, 0) 100%), 
                 url('image/1482515_original.jpg') no-repeat center center;
     background-size: cover;
 }
@@ -195,7 +160,6 @@ button {
     width: 30px;
     height: 1px;
     background-color: #c2c4b9;
-    flex-shrink: 0;
 }
 
 .subtitle-accent {
@@ -241,17 +205,7 @@ button {
     justify-content: center;
     gap: 10px;
     border-radius: 4px;
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-.btn svg {
-    flex-shrink: 0;
-    transition: transform 0.3s ease;
-}
-
-.btn:hover svg {
-    transform: translateX(3px);
+    transition: all 0.3s;
 }
 
 .btn-primary {
@@ -263,8 +217,6 @@ button {
 .btn-primary:hover {
     background-color: #d94c2e;
     border-color: #d94c2e;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(242, 92, 58, 0.35);
 }
 
 .btn-secondary {
@@ -276,7 +228,6 @@ button {
 .btn-secondary:hover {
     border-color: #fff;
     background-color: rgba(255, 255, 255, 0.1);
-    transform: translateY(-2px);
 }
 
 /* =========================================
@@ -293,7 +244,6 @@ button {
     justify-content: space-between;
     align-items: flex-end;
     margin-bottom: 40px;
-    gap: 40px;
 }
 
 .places-title {
@@ -313,6 +263,7 @@ button {
     margin-bottom: 10px;
 }
 
+/* Фильтры */
 .filters-row {
     display: flex;
     justify-content: space-between;
@@ -341,17 +292,12 @@ button {
     display: flex;
     align-items: center;
     gap: 8px;
-    transition: all 0.3s ease;
+    transition: all 0.3s;
     font-family: inherit;
-    outline: none;
 }
 
 .filter-btn:hover {
     background-color: #ebeae6;
-}
-
-.filter-btn:focus-visible {
-    box-shadow: 0 0 0 2px #f25c3a;
 }
 
 .filter-btn.active {
@@ -362,9 +308,9 @@ button {
 .filter-btn .icon {
     width: 16px;
     height: 16px;
-    flex-shrink: 0;
 }
 
+/* Сетка карточек */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -376,11 +322,6 @@ button {
     color: inherit;
     display: flex;
     flex-direction: column;
-    transition: transform 0.3s ease;
-}
-
-.place-card:hover {
-    transform: translateY(-4px);
 }
 
 .card-image {
@@ -390,7 +331,6 @@ button {
     background-color: #e0e0e0;
     margin-bottom: 20px;
     overflow: hidden;
-    border-radius: 2px;
 }
 
 .card-image img {
@@ -418,13 +358,9 @@ button {
     align-items: center;
     color: white;
     backdrop-filter: blur(4px);
-    transition: background 0.3s ease, transform 0.3s ease;
+    transition: background 0.3s;
     z-index: 2;
     cursor: pointer;
-}
-
-.card-bookmark:hover {
-    transform: scale(1.1);
 }
 
 .card-bookmark:hover, .card-bookmark.active {
@@ -433,11 +369,6 @@ button {
 
 .card-bookmark.active svg {
     fill: #ffffff;
-}
-
-.card-bookmark svg {
-    display: block;
-    transition: fill 0.3s ease;
 }
 
 .card-meta {
@@ -453,7 +384,6 @@ button {
     font-weight: 700;
     margin-bottom: 10px;
     color: #1a1a1a;
-    letter-spacing: -0.3px;
 }
 
 .card-desc {
@@ -464,6 +394,7 @@ button {
     flex-grow: 1;
 }
 
+/* Разделительная полоска */
 .section-divider {
     max-width: 1440px;
     margin: 0 auto;
@@ -486,7 +417,6 @@ button {
     justify-content: space-between;
     align-items: flex-end;
     margin-bottom: 50px;
-    gap: 40px;
 }
 
 .routes-main-title {
@@ -530,13 +460,11 @@ button {
 .guide-card:hover {
     background-color: #ebeae6;
     border-color: #ccc;
-    transform: translateY(-2px);
 }
 
 .guide-card.active {
     border-color: #f25c3a;
     background-color: rgba(242, 92, 58, 0.05);
-    box-shadow: 0 4px 16px rgba(242, 92, 58, 0.15);
 }
 
 .guide-header {
@@ -552,8 +480,6 @@ button {
     border-radius: 50%;
     object-fit: cover;
     background-color: #f25c3a;
-    display: block;
-    flex-shrink: 0;
 }
 
 .guide-name {
@@ -580,13 +506,9 @@ button {
     color: #f25c3a;
     font-size: 20px;
     font-weight: bold;
-    transition: transform 0.3s ease;
 }
 
-.guide-card:hover .guide-arrow {
-    transform: translateX(4px);
-}
-
+/* Таймлайн */
 .route-details {
     display: flex;
     flex-direction: column;
@@ -608,7 +530,6 @@ button {
     font-size: 36px;
     font-weight: 700;
     color: #1a1a1a;
-    letter-spacing: -0.5px;
 }
 
 .route-timeline {
@@ -621,11 +542,6 @@ button {
     align-items: flex-start;
     padding: 20px 0;
     border-bottom: 1px solid #e0e0e0;
-    transition: background-color 0.3s ease;
-}
-
-.timeline-step:hover {
-    background-color: rgba(0, 0, 0, 0.02);
 }
 
 .step-time {
@@ -634,7 +550,6 @@ button {
     font-weight: 600;
     color: #f25c3a;
     padding-top: 2px;
-    flex-shrink: 0;
 }
 
 .step-marker {
@@ -642,7 +557,6 @@ button {
     display: flex;
     justify-content: center;
     padding-top: 8px;
-    flex-shrink: 0;
 }
 
 .step-dot {
@@ -693,15 +607,16 @@ button {
    ========================================= */
 .outro-section {
     position: relative;
-    min-height: 100vh;
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    color: #ffffff;
-    background-color: #2b2d2a;
+    justify-content: center;
+    align-items: center;
     overflow: hidden;
+    background-color: #2b2d2a;
 }
 
+/* Картинка на фоне */
 .outro-bg-img {
     position: absolute;
     top: 0;
@@ -710,9 +625,9 @@ button {
     height: 100%;
     object-fit: cover;
     z-index: 0;
-    display: block;
 }
 
+/* Затемнение (как на 1 экране) */
 .outro-overlay {
     position: absolute;
     top: 0;
@@ -720,19 +635,16 @@ button {
     width: 100%;
     height: 100%;
     z-index: 1;
-    background: linear-gradient(90deg, rgba(61, 66, 59, 0.95) 0%, rgba(61, 66, 59, 0.7) 45%, rgba(255, 255, 255, 0) 100%);
+    background: linear-gradient(90deg, rgba(61, 66, 59, 0.9) 0%, rgba(61, 66, 59, 0.5) 45%, rgba(255, 255, 255, 0) 100%);
 }
 
+/* Текст */
 .outro-content {
     position: relative;
     z-index: 2;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     text-align: center;
     padding: 0 20px;
+    margin-bottom: 80px;
 }
 
 .outro-title {
@@ -741,33 +653,65 @@ button {
     letter-spacing: -2px;
     margin-top: 20px;
     line-height: 1.1;
+    color: #ffffff;
 }
 
-.site-footer {
-    position: relative;
+/* Футер (НЕПРОЗРАЧНЫЙ, ЦВЕТ КАК У ШАПКИ) */
+.outro-section .site-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
     z-index: 2;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 30px 60px;
-    background-color: rgba(43, 45, 42, 0.85);
-    backdrop-filter: blur(5px);
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    gap: 20px;
+    
+    /* Делаем фон точь-в-точь как у верхней плашки (43, 45, 42) */
+    background-color: rgb(43, 45, 42) !important; 
+    
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.footer-logo {
+.outro-section .footer-logo {
     display: flex;
     align-items: center;
     gap: 15px;
     font-weight: 700;
     font-size: 16px;
     color: #ffffff;
-    flex-shrink: 0;
 }
 
+.outro-section .footer-desc {
+    font-size: 13px;
+    color: #a0b0a3;
+    line-height: 1.4;
+}
+
+.outro-section .footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+.outro-section .footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.outro-section .footer-links a:hover {
+    opacity: 0.7;
+}
+
+.outro-section .footer-copy {
+    font-size: 12px;
+    color: #6d7d70;
+}
 .footer-logo-circle {
-    border: 1px solid #ffffff;
+    border: 1px solid #ffffff; /* Белая обводка, как на верхней плашке */
     background-color: transparent;
     color: #ffffff;
     border-radius: 50%;
@@ -778,62 +722,4 @@ button {
     align-items: center;
     font-size: 12px;
     font-weight: 600;
-    flex-shrink: 0;
-}
-
-.footer-desc {
-    font-size: 13px;
-    color: #a0b0a3;
-    line-height: 1.4;
-}
-
-.footer-links {
-    display: flex;
-    gap: 30px;
-}
-
-.footer-links a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    transition: opacity 0.3s ease;
-}
-
-.footer-links a:hover {
-    opacity: 0.7;
-}
-
-.footer-copy {
-    font-size: 12px;
-    color: #6d7d70;
-    flex-shrink: 0;
-}
-
-/* =========================================
-   ФОКУС И ДОСТУПНОСТЬ
-   ========================================= */
-a:focus-visible,
-button:focus-visible {
-    outline: 2px solid #f25c3a;
-    outline-offset: 2px;
-}
-
-/* =========================================
-   ПЛАВНОЕ ПОЯВЛЕНИЕ КАРТОЧЕК
-   ========================================= */
-@keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.place-card,
-.guide-card {
-    animation: fadeInUp 0.4s ease both;
 }
